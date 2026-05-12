@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Coding themed background</title>
+  <desc id="desc">Abstract code windows and lines on a deep blue background.</desc>
+  <rect width="1600" height="1000" fill="#061b3f"/>
+  <g opacity=".24" fill="none" stroke="#39d7ef" stroke-width="3">
+    <rect x="160" y="160" width="500" height="300" rx="22"/>
+    <rect x="930" y="250" width="420" height="260" rx="22"/>
+    <rect x="520" y="610" width="520" height="230" rx="22"/>
+    <path d="M220 240h250M220 300h360M220 360h210M990 330h250M990 390h300M590 690h360M590 750h230"/>
+    <path d="M760 235l-70 70 70 70M840 235l70 70-70 70"/>
+  </g>
+  <g opacity=".18" fill="#ffffff">
+    <circle cx="1350" cy="140" r="80"/>
+    <circle cx="260" cy="770" r="110"/>
+    <circle cx="1220" cy="780" r="150"/>
+  </g>
+</svg>

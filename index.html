@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student portfolio website of Suryansh Singh, Class 10 student at KV Gorakhpur.">
+  <title>Suryansh Singh | Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading website">
+    <div class="loader-ring"></div>
+    <p>Loading Portfolio</p>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Suryansh Singh home">Suryansh<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark and light mode">
+        <span class="theme-icon">☾</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <canvas id="particleCanvas" aria-hidden="true"></canvas>
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">KV Gorakhpur | Class 10</p>
+        <h1>Suryansh Singh</h1>
+        <p class="hero-subtitle">Class 10 Student | Future Web Developer</p>
+        <p class="typing-line">I am learning <span id="typingText"></span><span class="cursor">|</span></p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View My Projects</a>
+          <a class="btn secondary" href="images/suryansh-resume.txt" download>Download Resume</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-title reveal">
+        <p>About Me</p>
+        <h2>Curious student, growing developer</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="profile-card reveal">
+          <img src="images/profile-placeholder.svg" alt="Profile placeholder for Suryansh Singh">
+          <h3>Suryansh Singh</h3>
+          <p>Class 10 Student at Kendriya Vidyalaya Gorakhpur</p>
+        </div>
+
+        <div class="about-content reveal">
+          <p>
+            I study in Class 10 at KV Gorakhpur. I am interested in web development,
+            coding, technology, and AI. I am currently learning HTML, CSS, JavaScript,
+            and basic Python so I can become a software engineer and web developer.
+          </p>
+
+          <div class="progress-list">
+            <div class="progress-item">
+              <div><span>HTML</span><strong>90%</strong></div>
+              <div class="progress-track"><span data-width="90"></span></div>
+            </div>
+            <div class="progress-item">
+              <div><span>CSS</span><strong>82%</strong></div>
+              <div class="progress-track"><span data-width="82"></span></div>
+            </div>
+            <div class="progress-item">
+              <div><span>JavaScript</span><strong>68%</strong></div>
+              <div class="progress-track"><span data-width="68"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-title reveal">
+        <p>Skills</p>
+        <h2>Tools I am building with</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-icon">HTML</div>
+          <h3>HTML</h3>
+          <div class="mini-bar"><span data-width="90"></span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon">CSS</div>
+          <h3>CSS</h3>
+          <div class="mini-bar"><span data-width="82"></span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon">JS</div>
+          <h3>JavaScript</h3>
+          <div class="mini-bar"><span data-width="68"></span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon">PY</div>
+          <h3>Basic Python</h3>
+          <div class="mini-bar"><span data-width="60"></span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon">CD</div>
+          <h3>Canva/Designing</h3>
+          <div class="mini-bar"><span data-width="76"></span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon">CS</div>
+          <h3>Communication Skills</h3>
+          <div class="mini-bar"><span data-width="80"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-title reveal">
+        <p>Projects</p>
+        <h2>Beginner projects with real practice</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <img src="images/project-school.svg" alt="School Website Clone preview">
+          <div class="project-body">
+            <h3>School Website Clone</h3>
+            <p>A clean school homepage layout created with HTML and CSS.</p>
+            <div class="project-actions">
+              <a href="#" aria-label="Live demo for School Website Clone">Live Demo</a>
+              <a href="#" aria-label="Source code for School Website Clone">Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <img src="images/project-calculator.svg" alt="Calculator using JavaScript preview">
+          <div class="project-body">
+            <h3>Calculator using JavaScript</h3>
+            <p>A basic calculator that handles arithmetic operations.</p>
+            <div class="project-actions">
+              <a href="#">Live Demo</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <img src="images/project-todo.svg" alt="To-Do List App preview">
+          <div class="project-body">
+            <h3>To-Do List App</h3>
+            <p>A task manager with add, complete, and delete features.</p>
+            <div class="project-actions">
+              <a href="#">Live Demo</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <img src="images/project-weather.svg" alt="Weather App preview">
+          <div class="project-body">
+            <h3>Weather App</h3>
+            <p>A weather interface concept with cards for city forecast data.</p>
+            <div class="project-actions">
+              <a href="#">Live Demo</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <img src="images/project-portfolio.svg" alt="Student Portfolio Website preview">
+          <div class="project-body">
+            <h3>Student Portfolio Website</h3>
+            <p>This responsive portfolio for showcasing school, skills, and projects.</p>
+            <div class="project-actions">
+              <a href="#home">Live Demo</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section education" id="education">
+      <div class="section-title reveal">
+        <p>Education</p>
+        <h2>Academic journey</h2>
+      </div>
+
+      <div class="timeline reveal">
+        <article class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div>
+            <h3>Kendriya Vidyalaya Gorakhpur</h3>
+            <p>Class: 10 | Board: CBSE</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div>
+            <h3>Subjects of Interest</h3>
+            <p>Computer Science, Mathematics, and Science.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div>
+            <h3>Learning Goal</h3>
+            <p>Build strong coding fundamentals and become a confident developer.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section achievements" id="achievements">
+      <div class="section-title reveal">
+        <p>Achievements</p>
+        <h2>Small steps, strong progress</h2>
+      </div>
+
+      <div class="achievement-grid">
+        <article class="achievement-card reveal">
+          <strong class="counter" data-target="4">0</strong>
+          <p>Beginner JavaScript projects created</p>
+        </article>
+        <article class="achievement-card reveal">
+          <strong class="counter" data-target="10">0</strong>
+          <p>Class level with good academic performance</p>
+        </article>
+        <article class="achievement-card reveal">
+          <strong class="counter" data-target="3">0</strong>
+          <p>Core web technologies being learned</p>
+        </article>
+        <article class="achievement-card reveal">
+          <strong class="counter" data-target="1">0</strong>
+          <p>Participated in school coding activities</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="section-title reveal">
+        <p>Gallery</p>
+        <h2>Memories and coding moments</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item reveal">
+          <img src="images/gallery-school.svg" alt="School memories placeholder">
+          <figcaption>School Memories</figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="images/gallery-code.svg" alt="Coding screenshots placeholder">
+          <figcaption>Coding Screenshots</figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="images/gallery-event.svg" alt="Event photos placeholder">
+          <figcaption>Event Photos</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-title reveal">
+        <p>Contact</p>
+        <h2>Let's connect</h2>
+      </div>
+
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name">
+          <small class="error-message"></small>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com">
+          <small class="error-message"></small>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+          <small class="error-message"></small>
+
+          <button class="btn primary" type="submit">Send Message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+
+        <aside class="contact-panel reveal">
+          <h3>Find me online</h3>
+          <p>These links are placeholders. Replace them with real profiles when ready.</p>
+          <div class="social-links">
+            <a href="#" aria-label="GitHub profile">GH</a>
+            <a href="#" aria-label="Instagram profile">IG</a>
+            <a href="#" aria-label="LinkedIn profile">IN</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <button class="chatbot-button" id="chatbotButton" type="button" aria-label="Open chatbot">Chat</button>
+  <section class="chatbot" id="chatbot" aria-label="Portfolio chatbot">
+    <div class="chatbot-header">
+      <strong>Portfolio Bot</strong>
+      <button type="button" id="closeChatbot" aria-label="Close chatbot">×</button>
+    </div>
+    <div class="chatbot-body">
+      <p>Hello! Ask me about Suryansh's skills, projects, or school.</p>
+    </div>
+    <form class="chatbot-form" id="chatbotForm">
+      <input type="text" id="chatbotInput" placeholder="Type a question">
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>Made by Suryansh Singh</p>
+    <p>Copyright © <span id="year"></span> Suryansh Singh. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
